@@ -1,0 +1,154 @@
+@import url('reset.css');
+
+html, body{
+    height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+.container{
+    flex:1;
+}
+
+#um{
+    display: flex;
+    background-image: url('../images/image1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 610px;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    padding-top: 90px;
+    padding-bottom: 120px;
+}
+
+.imagem-um{
+    display: flex;
+    align-items: center;
+}
+.texto-um p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color:white;
+    font-weight: 400;
+    font-size: 22px;
+    text-align: center;
+}
+
+.botoes
+{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.botao-um{
+    border-radius: 30px;
+    background-color: white;
+    color: #23272A;
+    padding: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+.botao-dois{
+    border-radius: 30px;
+    background-color: #23272A;
+    color: white;
+    padding: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+#dois, #tres, #quatro{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 30px;
+}
+
+.texto-dois{
+    text-align: justify;
+}
+
+h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #23272A;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.textos p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #23272A;
+}
+
+#tres, #cinco{
+    background-color: #F6F6F6;
+}
+
+#cinco{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+    gap: 30px;
+}
+
+#texto-cinco{
+    text-align: center;
+}
+
+footer{
+    background-color: #23272A;
+    background-size: contain;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media  screen and (max-width: 850px) {
+    .container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .texto-um p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .botoes {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .botao-um,
+    .botao-dois {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
